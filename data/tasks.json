@@ -1,0 +1,20 @@
+[
+  {
+    "id": "39c8add6-ef13-4be5-b409-7bbcbe833cf1",
+    "title": "Set up Project Environment",
+    "description": "Created Maven project structure and verified Maven dependency compilation with Gson.",
+    "status": "DONE",
+    "priority": "MEDIUM",
+    "dueDate": "2026-05-26",
+    "createdAt": 1779775127565
+  },
+  {
+    "id": "507b1327-8cc8-4ff6-9895-985f7c833605",
+    "title": "Ace Java Interview Questions",
+    "description": "Review the study guide on core Java concepts, thread-safety, standard streams, and REST APIs.",
+    "status": "TODO",
+    "priority": "HIGH",
+    "dueDate": "2026-05-29",
+    "createdAt": 1779775127565
+  }
+]
